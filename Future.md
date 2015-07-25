@@ -3,5 +3,5 @@
 * 其中打开的ISSUE均为当前迭代需要完成的； 
 
 ## 二、[用例模型](https://github.com/derekhu0002/myresources/tree/master/requirements/futurers)由产品负责人生产和维护
-* 与业务沟通确认业务需求
+* 与业务沟通确认业务需求，确认发布版本需满足的功能与性能等各方面的要求
 * 与开发团队内部沟通，转化为迭代工作，并估算工作量
