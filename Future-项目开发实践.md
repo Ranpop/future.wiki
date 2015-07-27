@@ -8,11 +8,10 @@
 
 ## 二、用例建模
 * 由product owner完成
-* 输出usecase，放置在()
+* 输出usecase，放置在(https://github.com/derekhu0002/myresources/tree/master/requirements/futurers)
 
 ## 三、制定发布计划(release plan)
-* 由product owner完成
-* 输出usecase，放置在(https://github.com/derekhu0002/myresources/tree/master/requirements/futurers)
+* 由product owner与customer基于用例模型完成
 
 ## 四、制定迭代计划(sprint plan)
 * 由product owner 、developer在sprint计划会议上完成
