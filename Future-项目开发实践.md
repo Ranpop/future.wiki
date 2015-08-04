@@ -18,7 +18,7 @@
 * 由product owner 、developer在sprint计划会议上完成
 * 基于用例模型
 * 对选择的用例做工作量、时间等所需资源的评估
-* 在用例模型中标记，同时在ISSUE中列出挑选的用例
+* 在用例模型中标记，同时在ISSUE中列出挑选的用例（https://github.com/Ranpop/future/issues）
 
 ## 六、配置管理与持续集成
 * 代码托管在GITHUB
