@@ -4,7 +4,7 @@
 * developer-负责系统各模块的设计实现 pop loki derek
 
 ## 二、确定用户故事
-* 由product owner 、customer讨论完成，输出用户故事，放置在()
+* 由product owner 、customer讨论完成，输出用户故事，放置在(https://github.com/derekhu0002/myresources/tree/master/requirements/futurers)
 
 ## 三、用例建模
 * 由product owner基于用户故事完成
