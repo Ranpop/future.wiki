@@ -1,1 +1,1 @@
-Welcome to the future wiki!
+future wiki将带你快速进入项目开发过程！旅途愉快～
