@@ -3,5 +3,5 @@ http://www.cnblogs.com/haogj/p/3985438.html
 
 如何使用微信JS-SDK实际分享功能
 http://jingyan.baidu.com/album/d3b74d64c517051f77e609ed.html?picindex=1
-wxdf79e7cb44995aa3
-4e7919d11360ab9c7aa69bce02111d40
+AppID:wxdf79e7cb44995aa3<br>
+AppSecret:4e7919d11360ab9c7aa69bce02111d40
