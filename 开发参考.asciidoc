@@ -1,3 +1,41 @@
+《快速搭建 Node.js 开发环境以及加速 npm》
+
+http://fengmk2.com/blog/2014/03/node-env-and-faster-npm.html
+
+《Node.js 包教不包会》
+
+https://github.com/alsotang/node-lessons
+
+《最快的 js 编写方式》
+
+https://github.com/alsotang/fast-js
+
+《七天学会NodeJS》
+
+https://github.com/nqdeng/7-days-nodejs
+
+《Node入门-一本全面的Node.js教程》
+
+http://www.nodebeginner.org/index-zh-cn.html
+
+Node.js 资源
+
+《node weekly》
+
+http://nodeweekly.com/issues
+
+《node123-node.js中文资料导航》
+
+https://github.com/youyudehexie/node123
+
+《A curated list of delightful Node.js packages and resources》
+
+https://github.com/sindresorhus/awesome-nodejs
+
+《Node.js Books》
+
+https://github.com/pana/node-books
+
 express 3.x 迁移到 Express 4.x
 http://www.cnblogs.com/haogj/p/3985438.html
 
